@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">I'm Lathika Parre currently based in California<br><br>- 🔭 Interested in web development, app building, and creative tech ideas.<br>- 📚 Languages I'm learning: C++, Java, HTML, CSS, JavaScript<br>- 🌱 Tools I'm exploring: Git, VS code, Noed.js, React (soon!)<br><br>Goals: <br>- Build my own portfolio website<br>- Land a software engineering internship<br>- Transfer to a top CS university</p>
+<p align="left">I'm Lathika Parre currently based in California<br><br>- 🔭 Interested in data analyst, app building, and creative tech ideas.<br>- 📚 Languages I'm learning: C++, Python, SQL, Java, HTML, CSS, JavaScript<br>- 🌱 Tools I'm exploring: Git, VS code, Noed.js, Pandas (soon!)<br><br>Goals: <br>- Build my own portfolio website<br>- Land a Entry-level data analyst internship<br>- Graduate from Cal Poly Pomona</p>
 
 ###
 
@@ -37,7 +37,7 @@
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="react logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
   <img width="12" />
