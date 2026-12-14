@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">I'm Lathika Parre currently based in California<br><br>- 🔭 Interested in data analyst, app building, and creative tech ideas.<br>- 📚 Languages I'm learning: C++, Python, SQL, Java, HTML, CSS, JavaScript<br>- 🌱 Tools I'm exploring: Git, VS code, Noed.js, Pandas (soon!)<br><br>Goals: <br>- Build my own portfolio website<br>- Land an Entry-level data analyst internship<br>- Graduate from Cal Poly Pomona</p>
+<p align="left">I'm Lathika Parre currently based in California<br><br>- 🔭 Interested in data analyst, app building, and creative tech ideas.<br>- 📚 Languages I'm learning: C++, Python, SQL, Java, HTML, CSS, JavaScript<br>- 🌱 Tools I'm exploring: Git, VS code, Pandas <br><br>Goals: <br>- Build my own portfolio website<br>- Land an Entry-level data analyst internship<br>- Graduate from Cal Poly Pomona</p>
 
 ###
 
